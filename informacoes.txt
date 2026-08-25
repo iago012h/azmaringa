@@ -1,0 +1,63 @@
+INFORMAÇÕES DO SITE — STUDIO AZ MARINGÁ
+
+Nome: Studio AZ Maringá
+Nicho: Tatuagem Artística, Body Piercing e Barbearia
+
+Instagram oficial:
+https://www.instagram.com/studioazmaringa/
+
+Telefone / WhatsApp:
+(44) 99933-6820
+
+Link direto para orçamento:
+https://wa.me/5544999336820?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20no%20Studio%20AZ.
+
+Endereço:
+Av. Bento Munhoz da Rocha Neto, 545 — Maringá, PR
+
+Google Maps Embed:
+https://maps.google.com/maps?q=Av%20Bento%20Munhoz%20da%20Rocha%20Neto%20545%20Maring%C3%A1%20Pr&t=&z=15&ie=UTF8&iwloc=&output=embed
+
+ARQUIVO PRINCIPAL
+- index.html: landing page responsiva, com HTML semântico, CSS embutido e JavaScript puro.
+- Fontes Google e Font Awesome são carregados por CDN.
+- Imagens da página apontam para `assets/img/` com caminhos relativos e atributos de performance.
+
+ASSETS LOCAIS PADRONIZADOS
+- assets/img/logo-az.png
+- assets/img/hero-bg.jpg
+- assets/img/servico-tattoo.jpg
+- assets/img/servico-piercing.jpg
+- assets/img/servico-barbearia.jpg
+- assets/img/portfolio-1.jpg até assets/img/portfolio-6.jpg
+
+NOVOS ASSETS RECEBIDOS
+- logo.png: logo oficial recebida, mantida na pasta para uso futuro; removida da interface conforme solicitado.
+- barbearia.png: imagem real usada no card de Barbearia e no portfólio.
+- tatuagem5.png: nova imagem real usada no portfólio.
+- Os três arquivos ficam na raiz do projeto e são referenciados por caminhos relativos no index.html.
+- O index.html também usa diretamente tatuagem1.png, tatuagem2.png, tatuagem3.png, piercing.png e piercing1.png.
+
+RECURSOS IMPLEMENTADOS
+- Navbar fixa com menu hambúrguer funcional no mobile.
+- CTAs de WhatsApp com mensagem personalizada.
+- Hero com localização, proposta de valor e chamadas de ação.
+- Cards de Tatuagem Artística, Body Piercing e Barbearia Premium.
+- Galeria estilo feed do Instagram com link para o perfil oficial.
+- Fluxo de orçamento em três etapas.
+- FAQ accordion em JavaScript.
+- Bloco de contato, telefone, Instagram e mapa incorporado.
+- Botão flutuante de WhatsApp com animação de pulso.
+- Status dinâmico “Horários da Semana Abertos”.
+- Scroll reveal nativo com Intersection Observer.
+- Lightbox acessível para ampliar os seis itens do portfólio.
+- Modal fecha por botão, clique no overlay ou tecla ESC.
+- FAQ com `aria-expanded`, `aria-controls` e regiões semânticas.
+
+ANTES DA PUBLICAÇÃO
+- Confirmar horário oficial de atendimento e atualizar o texto do bloco de localização.
+- O visual foi direcionado para uma estética mais autoral de tattoo/barbearia, com tipografia condensada, textura de impressão, molduras assimétricas e contraste carmesim.
+- Não há imagens de banco ou URLs externas de fotografia no HTML. Os arquivos antigos em `assets/img/` permanecem apenas como cópias de compatibilidade e não são mais usados pela página.
+- Confirmar autorização para uso da marca, textos, imagens e quantidade de posts exibida.
+- Testar os links de WhatsApp, Instagram, telefone e o endereço do mapa.
+- Publicar a pasta `studio-az-maringa` em um servidor com HTTPS.

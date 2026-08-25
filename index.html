@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151515">
+<meta name="description" content="Studio AZ Maringá — tatuagem, piercing e barbearia.">
+<title>STUDIO AZ / Maringá</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+/* =========================================================
+   STUDIO AZ — ART DIRECTION
+   "TATTOO FLASH SHEET / STREET POSTER / WORKSHOP WALL"
+   No gradients. No glass. No rounded cards. No SaaS UI.
+   ========================================================= */
+:root{
+  --paper:#F5F5F5;
+  --paper-dark:#D9D9DC;
+  --ink:#0A0A0C;
+  --ink-2:#18181C;
+  --acid:#FFFFFF;
+  --red:#E50914;
+  --blue:#0A0A0C;
+  --white:#FFFFFF;
+  --gray:#73737A;
+  --text-secondary:#5F5F66;
+  --accent-red-glow:rgba(229,9,20,.35);
+  --line:rgba(10,10,12,.22);
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;
+  overflow-x:hidden;
+}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--acid);color:#000}
+.container{width:min(var(--max),calc(100% - 34px));margin:auto}
+
+/* typography intentionally uses system faces, not template web fonts */
+.display{
+  font-family:"Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
+  font-stretch:condensed;
+  font-weight:900;
+  letter-spacing:-.055em;
+  line-height:.78;
+}
+.mono{
+  font-family:"Courier New",Courier,monospace;
+  font-size:.68rem;
+  line-height:1.3;
+  letter-spacing:.04em;
+}
+.eyebrow{
+  font:700 .64rem/1 "Courier New",monospace;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.section{padding:110px 0;border-top:2px solid var(--ink)}
+.red{color:var(--red)}
+.acid{color:var(--acid);background:var(--ink);padding:0 .12em}
+
+/* noise made with CSS, not an overlay gradient */
+body:before{
+  content:"";position:fixed;z-index:99;inset:0;pointer-events:none;opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------- HEADER ---------------- */
+header{
+  position:fixed;z-index:60;left:0;right:0;top:0;
+  height:67px;background:var(--paper);
+  border-bottom:2px solid var(--ink);
+}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:9px}
+.brand span{display:flex;flex-direction:column;align-items:flex-start}
+.brand-name{
+  font-family:Impact,"Arial Narrow",sans-serif;font-size:1.35rem;
+  letter-spacing:-.02em;line-height:.8;
+}
+.brand-place{margin-top:4px;font:700 .52rem "Courier New",monospace;text-transform:uppercase;letter-spacing:.06em}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{
+  font:700 .65rem "Courier New",monospace;text-transform:uppercase;
+  border-bottom:1px solid transparent;padding-bottom:3px;
+}
+.nav-links a:hover{border-color:var(--red);color:var(--red)}
+.nav-cta{
+  padding:11px 15px;background:var(--ink);color:var(--white);
+  border:0;font:700 .64rem "Courier New",monospace;text-transform:uppercase;
+}
+.nav-cta:hover{background:var(--red)}
+.menu-button{display:none;border:0;background:none;font-size:1.15rem}
+
+/* ---------------- HERO / POSTER ---------------- */
+.hero{
+  min-height:930px;padding-top:67px;position:relative;overflow:hidden;
+  background:var(--paper);
+}
+.hero-inner{
+  min-height:863px;display:grid;grid-template-columns:76px 1fr 280px;
+  gap:24px;align-items:stretch;
+}
+.hero-rail{
+  border-right:2px solid var(--ink);writing-mode:vertical-rl;
+  display:flex;align-items:center;justify-content:flex-end;padding:25px 0 35px;
+  transform:rotate(180deg);
+}
+.hero-rail span{font-weight:700}
+.hero-main{position:relative;padding:72px 0 45px}
+.hero-kicker{
+  display:inline-block;background:var(--red);color:#fff;padding:7px 10px;
+  font:700 .63rem "Courier New",monospace;transform:rotate(-1deg);
+}
+.hero h1{
+  margin:27px 0 0;
+  font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(6rem,17vw,14.8rem);
+  font-weight:900;letter-spacing:-.075em;line-height:.69;
+  text-transform:uppercase;
+}
+.hero h1 .outline{
+  color:transparent;-webkit-text-stroke:2px var(--ink);
+}
+.hero-note{
+  max-width:490px;margin:34px 0 0 9%;
+  font-size:.92rem;line-height:1.45;font-weight:700;
+  border-left:5px solid var(--red);padding-left:14px;
+}
+.hero-actions{margin:38px 0 0 9%;display:flex;gap:9px;flex-wrap:wrap}
+.button{
+  display:inline-flex;align-items:center;gap:9px;padding:13px 17px;
+  background:var(--ink);color:var(--white);border:2px solid var(--ink);
+  font:700 .66rem "Courier New",monospace;text-transform:uppercase;
+  transition:transform .15s,background .15s;
+}
+.hero-actions .button{padding:16px 24px;font-size:.76rem}
+.button:hover{transform:translate(-3px,-3px);background:var(--red);border-color:var(--red)}
+.button.outline{background:transparent;color:var(--ink)}
+.button.outline:hover{color:#fff}
+.button.whatsapp{background:var(--red);border-color:var(--red)}
+.hero-side{
+  border-left:2px solid var(--ink);padding:35px 0 25px 22px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.hero-photo{margin:18px 0 22px;border-left:2px solid var(--ink);padding-left:10px;height:360px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}.hero-photo figcaption{margin-top:7px;color:var(--gray)}
+.hero-side .stamp{
+  width:108px;height:108px;border:3px solid var(--ink);border-radius:50%;
+  display:grid;place-items:center;text-align:center;
+  font:900 .62rem "Courier New",monospace;transform:rotate(9deg);
+}
+.hero-side .stamp i{font-size:1.5rem}
+.hero-side-bottom{border-top:2px solid var(--ink);padding-top:17px}
+.hero-side-bottom strong{
+  display:block;font:900 4.7rem/.72 Impact,"Arial Narrow",sans-serif;
+  letter-spacing:-.06em;
+}
+.hero-side-bottom span{display:block;margin-top:12px}
+.hero-tape{
+  position:absolute;right:7%;top:48%;z-index:3;background:var(--acid);
+  padding:10px 18px;border:2px solid var(--ink);
+  font:900 .7rem "Courier New",monospace;transform:rotate(-5deg);
+  box-shadow:6px 6px 0 var(--ink);
+}
+.hero-bottom{
+  position:absolute;bottom:0;left:0;right:0;border-top:2px solid var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 14px;
+  font:700 .58rem "Courier New",monospace;text-transform:uppercase;
+}
+.hero-bottom span:first-child{flex-shrink:0}
+
+/* ---------------- SERVICES / WALL OF FLYERS ---------------- */
+.services-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
+.services-head h2{
+  margin:0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(4.5rem,10vw,9rem);letter-spacing:-.07em;line-height:.7;
+}
+.services-head p{width:300px;font-size:.78rem;font-weight:700;line-height:1.4}
+.service-wall{border-top:3px solid var(--ink)}
+.service{
+  min-height:205px;display:grid;
+  grid-template-columns:60px minmax(180px,230px) minmax(150px,.75fr) minmax(220px,1.2fr) minmax(125px,.65fr);
+  align-items:center;gap:20px;border-bottom:1px solid var(--line);
+}
+.service>*{min-width:0}
+.service:hover{background:var(--ink);color:var(--white)}
+.service-num{align-self:start;padding-top:18px;color:var(--red);font:700 .65rem "Courier New"}
+.service-photo{height:150px;overflow:hidden;border:2px solid var(--ink)}
+.service-photo img{width:100%;height:100%;object-fit:cover;object-position:center;background:var(--paper-dark)}
+.service h3{
+  margin:0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(3rem,5vw,5rem);letter-spacing:-.055em;line-height:.75;
+}
+.service-desc{font-size:.77rem;line-height:1.5;font-weight:600}
+.service-desc,.service h3,.service-action{min-width:0;overflow-wrap:anywhere}
+.service-desc b{display:block;font:700 .62rem "Courier New";margin-bottom:9px;color:var(--red)}
+.service:hover .service-desc b{color:var(--acid)}
+.service-action{justify-self:end;text-align:right;white-space:nowrap}
+.service-action a{font:700 .63rem "Courier New";text-transform:uppercase}
+.service-action i{color:var(--red);margin-left:7px}
+
+/* ---------------- PORTFOLIO / CONTACT SHEET ---------------- */
+.portfolio{background:var(--ink);color:var(--white);border-color:var(--paper)}
+.portfolio .eyebrow{color:var(--text-secondary)}
+.portfolio-header{
+  display:grid;grid-template-columns:1fr 1fr;align-items:end;
+  border-bottom:2px solid var(--white);padding-bottom:20px;margin-bottom:18px;
+}
+.portfolio-header h2{
+  margin:0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(5rem,12vw,12rem);letter-spacing:-.08em;line-height:.68;
+}
+.portfolio-meta{text-align:right}
+.portfolio-meta strong{font:700 .75rem "Courier New"}
+.portfolio-meta span{display:block;color:var(--gray);margin-top:7px;font-size:.68rem}
+.portfolio-grid{
+  display:grid;grid-template-columns:repeat(12,1fr);
+  grid-auto-rows:95px;gap:12px;
+}
+.portfolio-item{position:relative;overflow:hidden;border:0;padding:0;background:var(--ink-2);cursor:pointer}
+.portfolio-item:nth-child(1){grid-column:1 / 7;grid-row:span 7}
+.portfolio-item:nth-child(2){grid-column:7 / 9;grid-row:span 4}
+.portfolio-item:nth-child(3){grid-column:9 / 13;grid-row:span 5}
+.portfolio-item:nth-child(4){grid-column:7 / 10;grid-row:span 5}
+.portfolio-item:nth-child(5){grid-column:10 / 13;grid-row:span 4}
+.portfolio-item:nth-child(6){grid-column:1 / 6;grid-row:span 3}
+.portfolio-item img{width:100%;height:100%;object-fit:cover;background:var(--ink-2);transition:transform .35s}
+.portfolio-item:hover img,.portfolio-item:focus-visible img{transform:scale(1.035)}
+.portfolio-item:after{
+  content:"";position:absolute;inset:8px;border:1px solid var(--acid);
+  opacity:0;transition:.2s;pointer-events:none;
+}
+.portfolio-item:hover:after{opacity:1}
+.portfolio-label{
+  position:absolute;z-index:2;left:9px;bottom:8px;padding:5px 7px;
+  background:var(--acid);color:#000;font:900 .58rem "Courier New";
+}
+
+/* ---------------- PROCESS / TECHNICAL SHEET ---------------- */
+.process{background:var(--blue);color:#fff;border-color:#fff}
+.process-grid{display:grid;grid-template-columns:.75fr 1.8fr;gap:75px}
+.process-title h2{
+  margin:14px 0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(4rem,8vw,8rem);line-height:.7;letter-spacing:-.07em;
+}
+.process-title p{max-width:300px;font-size:.8rem;font-weight:700}
+.steps{border-top:2px solid #fff}
+.step{
+  display:grid;grid-template-columns:65px 1fr 1fr;gap:25px;
+  padding:28px 0;border-bottom:1px solid rgba(255,255,255,.4)
+}
+.step-no{font:700 .65rem "Courier New";color:var(--acid)}
+.step h3{margin:0;font-family:Impact,"Arial Narrow",sans-serif;font-size:2.7rem;letter-spacing:-.04em;line-height:.8}
+.step p{font-size:.76rem;font-weight:600;margin:0}
+
+/* ---------------- FAQ / PAPER FORM ---------------- */
+.faq{background:var(--paper-dark)}
+.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:75px}
+.faq-title h2{
+  margin:12px 0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(4rem,8vw,8rem);line-height:.68;letter-spacing:-.07em;
+}
+.faq-title p{font-size:.75rem;font-weight:700;max-width:280px}
+.faq-list{border-top:3px solid var(--ink)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-question{
+  width:100%;display:flex;justify-content:space-between;gap:15px;
+  border:0;background:none;padding:20px 0;text-align:left;cursor:pointer;
+  font:700 .76rem "Courier New";text-transform:uppercase;
+}
+.faq-question i{color:var(--red)}
+.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}
+.faq-answer>div{overflow:hidden}
+.faq-answer p{font-size:.75rem;max-width:680px;margin:0}
+.faq-item.open .faq-answer{grid-template-rows:1fr}
+.faq-item.open .faq-answer p{padding-bottom:19px}
+
+/* ---------------- LOCATION / RECEIPT ---------------- */
+.contact{background:var(--paper);border-top:3px solid var(--ink)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:42px;align-items:stretch}
+.contact-card{
+  border:3px solid var(--ink);padding:27px;background:var(--paper);
+  box-shadow:10px 10px 0 var(--ink);min-width:0;
+}
+.contact-card h2{
+  margin:14px 0 38px;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:clamp(4rem,8vw,8rem);line-height:.68;letter-spacing:-.07em;
+}
+.detail{display:grid;grid-template-columns:25px 1fr;gap:12px;margin:20px 0;font-size:.75rem;font-weight:700}
+.detail i{color:var(--red);margin-top:3px}
+.detail strong{display:block;font:700 .61rem "Courier New";margin-bottom:4px}
+.map{display:block;width:100%;height:100%;min-height:450px;min-width:0;border:3px solid var(--ink);border-radius:2px;filter:grayscale(1) contrast(1.2)}
+
+/* ---------------- FOOTER ---------------- */
+footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3px solid var(--ink)}
+.footer-content{display:flex;justify-content:space-between;gap:30px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap;font:700 .6rem "Courier New";text-transform:uppercase}
+.footer-links a:hover{color:var(--acid)}
+.footer-copy{color:#777;font-size:.67rem}
+.footer-logo{font:900 3rem/.7 Impact,"Arial Narrow",sans-serif;letter-spacing:-.07em}
+.floating{
+  position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;
+  display:grid;place-items:center;background:var(--red);color:#fff;
+  border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);font-size:1.4rem;
+}
+.tooltip{
+  position:absolute;right:67px;white-space:nowrap;background:var(--ink);color:#fff;
+  padding:8px;font:700 .6rem "Courier New";opacity:0;pointer-events:none
+}
+.floating:hover .tooltip{opacity:1}
+
+/* ---------------- MOTION / LIGHTBOX ---------------- */
+.reveal{opacity:0;transform:translateY(14px);transition:.5s ease}
+.reveal.visible{opacity:1;transform:none}
+.lightbox{
+  position:fixed;z-index:100;inset:0;display:grid;place-items:center;
+  padding:20px;background:rgba(10,10,10,.96);opacity:0;visibility:hidden;transition:.2s
+}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{width:auto;max-width:92vw;max-height:82vh;object-fit:contain}
+.lightbox-close{
+  position:absolute;top:18px;right:18px;width:45px;height:45px;
+  background:var(--acid);border:2px solid #000;color:#000;font-size:1.4rem;cursor:pointer
+}
+.lightbox-caption{position:absolute;bottom:20px;color:#fff;font:700 .65rem "Courier New"}
+:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media(max-width:900px){
+  .nav-links,.nav-cta{display:none}
+  .menu-button{display:block}
+  .nav-links{
+    position:absolute;top:67px;left:0;right:0;padding:18px;
+    background:var(--paper);border-bottom:2px solid var(--ink)
+  }
+  .nav-links.open{display:flex;flex-direction:column;align-items:flex-start}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-rail{display:none}
+  .hero-side{display:none}
+  .hero-main{padding-top:95px}
+  .hero-tape{right:4%;top:52%}
+  .service{
+    grid-template-columns:45px 190px minmax(0,1fr);
+    grid-template-areas:"num photo title" "num photo desc" "num photo action";
+    gap:17px;min-height:220px;
+  }
+  .service-num{grid-area:num}
+  .service-photo{grid-area:photo}
+  .service h3{grid-area:title}
+  .service-desc{grid-area:desc}
+  .service-action{grid-area:action;justify-self:start;text-align:left}
+  .process-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .portfolio-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+  .portfolio-item:nth-child(n){grid-column:auto;grid-row:auto}
+  .portfolio-item:nth-child(1){grid-column:span 2;grid-row:span 3}
+  .portfolio-item:nth-child(4){grid-column:span 2}
+}
+@media(max-width:600px){
+  .container{width:calc(100% - 24px)}
+  .hero{min-height:760px}
+  .hero-inner{min-height:693px}
+  .hero h1{font-size:clamp(4.35rem,21vw,6.8rem);letter-spacing:-.08em}
+  .services-head h2{font-size:clamp(3.8rem,18vw,6.2rem)}
+  .portfolio-header h2{font-size:clamp(4rem,19vw,7rem)}
+  .process-title h2{font-size:clamp(3.6rem,18vw,6.2rem)}
+  .faq-title h2,.contact-card h2{font-size:clamp(3.6rem,18vw,6.2rem)}
+  .hero-note,.hero-actions{margin-left:0}
+  .hero-tape{top:auto;bottom:90px}
+  .services-head{display:block}
+  .services-head p{width:auto;margin-top:25px}
+  .hero-bottom{padding-inline:0;font-size:.52rem}
+  .service{
+    grid-template-columns:31px minmax(0,1fr);
+    grid-template-areas:"num photo" "num title" "num desc" "num action";
+    padding:18px 0;gap:12px;
+  }
+  .service-photo{height:180px}
+  .service h3{margin-top:8px}
+  .service-desc{font-size:.74rem}
+  .portfolio-header{grid-template-columns:1fr}
+  .portfolio-meta{text-align:left;margin-top:22px}
+  .portfolio-grid{grid-template-columns:1fr;grid-auto-rows:260px}
+  .portfolio-item:nth-child(n){grid-column:auto!important;grid-row:auto!important}
+  .step{grid-template-columns:45px 1fr}
+  .step p{grid-column:2}
+  .footer-content{display:block}
+  .footer-links{margin-top:30px}
+  .map{min-height:330px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio" aria-label="Studio AZ, início">
+      <span><strong class="brand-name">STUDIO AZ</strong><small class="brand-place">Maringá / PR</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+    <nav id="menu" class="nav-links" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#localizacao">Endereço</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20no%20Studio%20AZ." target="_blank" rel="noopener">+ WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="container hero-inner">
+    <aside class="hero-rail mono"><span>AV. BENTO MUNHOZ / 545 / MARINGÁ / PR</span></aside>
+    <div class="hero-main reveal">
+      <span class="hero-kicker">TATTOO / PIERCING / BARBEARIA</span>
+      <h1 class="display">FEITO<br><span class="outline">NA</span> <span class="red">PELE.</span></h1>
+      <p class="hero-note">Projeto sob medida. Mão firme. Material descartável. Sem desenho pronto vendido como personalidade.</p>
+      <div class="hero-actions">
+        <a class="button whatsapp" href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20no%20Studio%20AZ." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Mandar ideia</a>
+        <a class="button outline" href="#portfolio">Ver portfolio</a>
+      </div>
+      <div class="hero-tape">NÃO É SÓ TINTA.</div>
+    </div>
+    <aside class="hero-side">
+      <figure class="hero-photo reveal"><img src="tatoo.png" alt="Trabalho autoral de tatuagem do Studio AZ" loading="lazy" decoding="async"><figcaption class="mono">TRABALHO / 003</figcaption></figure>
+      <div class="stamp"><div><i class="fa-solid fa-bolt"></i><br>AZ<br>EST. MARINGÁ</div></div>
+      <div class="hero-side-bottom mono"><strong>01</strong>ESTÚDIO<br>DE TATTOO / PIERCING / BARBEARIA</div>
+    </aside>
+  </div>
+  <div class="hero-bottom"><span>STUDIO AZ</span><span>PRECISÃO / ASSEPSIA / AUTORIA</span><span>SCROLL ↓</span></div>
+</section>
+
+<section class="section" id="servicos">
+<div class="container">
+  <div class="services-head reveal">
+    <h2>NA<br>BANCADA.</h2>
+    <p>Três frentes. Uma mesma regra: fazer direito. O projeto muda conforme a pessoa, a anatomia e o resultado que se quer.</p>
+  </div>
+  <div class="service-wall">
+    <article class="service reveal">
+      <span class="service-num">[01]</span>
+      <div class="service-photo"><img src="tatoo.png" alt="Tatuagem artística autoral do Studio AZ" loading="lazy" decoding="async"></div>
+      <h3>TATTOO</h3>
+      <div class="service-desc"><b>BLACKWORK / FINELINE / REALISMO</b>Desenho autoral e projeto personalizado. Referências entram na conversa; cópia não é o objetivo.</div>
+      <div class="service-action"><a href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Quero%20criar%20uma%20tatuagem%20art%C3%ADstica%20no%20Studio%20AZ." target="_blank" rel="noopener">Começar projeto <i>→</i></a></div>
+    </article>
+    <article class="service reveal">
+      <span class="service-num">[02]</span>
+      <div class="service-photo"><img src="piercing1.png" alt="Joia e procedimento de piercing do Studio AZ" loading="lazy" decoding="async"></div>
+      <h3>PIERCING</h3>
+      <div class="service-desc"><b>TITÂNIO / AÇO GRAU IMPLANTE</b>Perfuração com assepsia rigorosa e escolha da joia levando em conta o procedimento e a anatomia.</div>
+      <div class="service-action"><a href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20body%20piercing%20e%20joias." target="_blank" rel="noopener">Escolher joia <i>→</i></a></div>
+    </article>
+    <article class="service reveal">
+      <span class="service-num">[03]</span>
+      <div class="service-photo"><img src="corte.png" alt="Corte e barba da barbearia" loading="lazy" decoding="async"></div>
+      <h3>BARBEARIA</h3>
+      <div class="service-desc"><b>CORTE / NAVALHA / TOALHA QUENTE</b>Clássico quando precisa ser clássico. Moderno quando pede mudança. Acabamento sem pressa.</div>
+      <div class="service-action"><a href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20barbearia%20do%20Studio%20AZ." target="_blank" rel="noopener">Marcar horário <i>→</i></a></div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="section portfolio" id="portfolio">
+<div class="container">
+  <div class="portfolio-header reveal">
+    <div><div class="eyebrow">FOLHA DE CONTATO / AZ-026</div><h2>TRABALHOS</h2></div>
+    <div class="portfolio-meta mono"><strong>@STUDIOAZMARINGA</strong><span>Alguns trabalhos, o resto está no Instagram.</span></div>
+  </div>
+  <div class="portfolio-grid">
+    <button class="portfolio-item reveal" type="button" data-image="tatoo.png" data-caption="#Blackwork"><img src="tatoo.png" alt="Tattoo Blackwork autoral" loading="lazy" decoding="async"><span class="portfolio-label">#BLACKWORK</span></button>
+    <button class="portfolio-item reveal" type="button" data-image="tatuagem2.png" data-caption="#Fineline"><img src="tatuagem2.png" alt="Tattoo Fineline" loading="lazy" decoding="async"><span class="portfolio-label">#FINELINE</span></button>
+    <button class="portfolio-item reveal" type="button" data-image="tatuagem3.png" data-caption="#Realismo"><img src="tatuagem3.png" alt="Tattoo Realismo" loading="lazy" decoding="async"><span class="portfolio-label">#REALISMO</span></button>
+    <button class="portfolio-item reveal" type="button" data-image="tatuagem5.png" data-caption="#OldSchool"><img src="tatuagem5.png" alt="Tatuagem autoral Old School" loading="lazy" decoding="async"><span class="portfolio-label">#OLDSCHOOL</span></button>
+    <button class="portfolio-item reveal" type="button" data-image="piercing.png" data-caption="#JoalheriaTitanio"><img src="piercing.png" alt="Perfuração de piercing e joalheria" loading="lazy" decoding="async"><span class="portfolio-label">#TITÂNIO</span></button>
+    <button class="portfolio-item reveal" type="button" data-image="corte.png" data-caption="#Barbearia"><img src="corte.png" alt="Corte e barba" loading="lazy" decoding="async"><span class="portfolio-label">#BARBEARIA</span></button>
+  </div>
+  <div style="margin-top:18px"><a class="button outline" style="color:#fff;border-color:#fff" href="https://www.instagram.com/studioazmaringa/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Abrir @studioazmaringa</a></div>
+</div>
+</section>
+
+<section class="section process" id="orcamento">
+<div class="container process-grid">
+  <div class="process-title reveal">
+    <div class="eyebrow">FICHA DE ATENDIMENTO</div>
+    <h2>COMO<br>COMEÇA?</h2>
+    <p>Não precisa chegar sabendo explicar tecnicamente. Só manda a ideia. A parte de transformar isso em projeto é nossa.</p>
+  </div>
+  <div class="steps">
+    <article class="step reveal"><span class="step-no">01 /</span><h3>MANDA A IDEIA</h3><p>Referência, desenho, foto ou só a descrição. Tamanho e região do corpo ajudam a entender o projeto.</p></article>
+    <article class="step reveal"><span class="step-no">02 /</span><h3>CONVERSA</h3><p>Ajustamos estilo, composição, detalhes e possibilidades. Aqui nasce o projeto.</p></article>
+    <article class="step reveal"><span class="step-no">03 /</span><h3>AGENDA</h3><p>Projeto aprovado, horário reservado e instruções passadas. Depois é cadeira, máquina e tatuagem.</p></article>
+  </div>
+</div>
+</section>
+
+<section class="section faq" id="faq">
+<div class="container faq-grid">
+  <div class="faq-title reveal"><div class="eyebrow">PERGUNTAS DE BALCÃO</div><h2>ANTES<br>DA<br>AGULHA.</h2><p>O básico que vale saber antes de marcar.</p></div>
+  <div class="faq-list reveal">
+    <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Como funciona a biossegurança? <i class="fa-solid fa-plus"></i></button><div class="faq-answer"><div><p>Usamos materiais 100% descartáveis, assepsia adequada e protocolos rigorosos de segurança em todos os atendimentos.</p></div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Quanto custa uma tatuagem? <i class="fa-solid fa-plus"></i></button><div class="faq-answer"><div><p>O valor muda conforme tamanho, região, estilo e complexidade. Manda a ideia no WhatsApp e fazemos o orçamento.</p></div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">E depois da sessão? <i class="fa-solid fa-plus"></i></button><div class="faq-answer"><div><p>Você recebe as orientações de cuidado após o atendimento. Em geral: limpeza adequada, hidratação conforme indicação e proteção do sol.</p></div></div></div>
+    <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false">Que joia vocês usam? <i class="fa-solid fa-plus"></i></button><div class="faq-answer"><div><p>Trabalhamos com titânio e aço cirúrgico grau implante, escolhidos de acordo com o procedimento e a anatomia.</p></div></div></div>
+  </div>
+</div>
+</section>
+
+<section class="section contact" id="localizacao">
+<div class="container contact-grid">
+  <div class="contact-card reveal">
+    <div class="eyebrow">ONDE FICA</div>
+    <h2>PASSA<br>NO AZ.</h2>
+    <div class="detail"><i class="fa-solid fa-location-dot"></i><span><strong>ENDEREÇO</strong>Av. Bento Munhoz da Rocha Neto, 545<br>Maringá — PR</span></div>
+    <div class="detail"><i class="fa-solid fa-clock"></i><span><strong>HORÁRIO</strong>Consulte disponibilidade pelo WhatsApp.</span></div>
+    <div class="detail"><i class="fa-brands fa-whatsapp"></i><span><strong>WHATSAPP</strong>(44) 99933-6820</span></div>
+    <a class="button whatsapp" href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20no%20Studio%20AZ." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Falar com o Studio AZ</a>
+  </div>
+  <iframe class="map reveal" title="Mapa do Studio AZ Maringá" loading="lazy" src="https://maps.google.com/maps?q=Av%20Bento%20Munhoz%20da%20Rocha%20Neto%20545%20Maring%C3%A1%20Pr&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container footer-content">
+  <div><div class="footer-logo">STUDIO AZ</div><div class="footer-copy">TATTOO / PIERCING / BARBEARIA<br>Maringá — PR / © 2026</div></div>
+  <nav class="footer-links"><a href="#servicos">Serviços</a><a href="#portfolio">Portfolio</a><a href="#orcamento">Orçamento</a><a href="#faq">FAQ</a><a href="https://www.instagram.com/studioazmaringa/" target="_blank" rel="noopener">Instagram</a></nav>
+</div>
+</footer>
+
+<a class="floating" href="https://wa.me/5544999336820?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20no%20Studio%20AZ." target="_blank" rel="noopener" aria-label="Falar com o Studio AZ pelo WhatsApp"><span class="tooltip">FALAR NO WHATSAPP</span><i class="fa-brands fa-whatsapp"></i></a>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada do portfólio">
+  <button class="lightbox-close" type="button" aria-label="Fechar imagem">×</button>
+  <img src="" alt=""><span class="lightbox-caption"></span>
+</div>
+
+<script>
+(()=>{
+  const menuButton=document.querySelector('.menu-button'),menu=document.querySelector('#menu');
+  const closeMenu=()=>{
+    menu.classList.remove('open');document.body.classList.remove('lock');
+    menuButton.setAttribute('aria-expanded','false');
+    menuButton.innerHTML='<i class="fa-solid fa-bars"></i>';
+  };
+  menuButton.addEventListener('click',()=>{
+    const open=!menu.classList.contains('open');
+    menu.classList.toggle('open',open);document.body.classList.toggle('lock',open);
+    menuButton.setAttribute('aria-expanded',String(open));
+    menuButton.innerHTML=`<i class="fa-solid fa-${open?'xmark':'bars'}"></i>`;
+  });
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+
+  const reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}
+      })
+    },{threshold:.1});
+    reveals.forEach(el=>observer.observe(el));
+  }else reveals.forEach(el=>el.classList.add('visible'));
+
+  const modal=document.querySelector('.lightbox');
+  const modalImage=modal.querySelector('img');
+  const caption=modal.querySelector('.lightbox-caption');
+  const closeModal=()=>{
+    modal.classList.remove('open');document.body.classList.remove('lock');
+    modalImage.src='';
+  };
+  document.querySelectorAll('.portfolio-item').forEach(item=>{
+    item.addEventListener('click',()=>{
+      modalImage.src=item.dataset.image;
+      modalImage.alt=item.querySelector('img').alt;
+      caption.textContent=item.dataset.caption;
+      modal.classList.add('open');document.body.classList.add('lock');
+    });
+  });
+  modal.querySelector('.lightbox-close').addEventListener('click',closeModal);
+  modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+
+  document.querySelectorAll('.faq-question').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const item=button.closest('.faq-item');
+      const open=item.classList.toggle('open');
+      button.setAttribute('aria-expanded',String(open));
+      document.querySelectorAll('.faq-item').forEach(other=>{
+        if(other!==item){
+          other.classList.remove('open');
+          other.querySelector('.faq-question').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){closeModal();closeMenu()}
+  });
+})();
+</script>
+</body>
+</html>
