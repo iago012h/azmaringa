@@ -43,13 +43,13 @@ img{display:block;max-width:100%}
 ::selection{background:var(--acid);color:#000}
 .container{width:min(var(--max),calc(100% - 34px));margin:auto}
 
-/* typography intentionally uses system faces, not template web fonts */
+/* CORREÇÃO 1: Espaçamento de letras (letter-spacing) e altura de linha (line-height) ajustados */
 .display{
   font-family:"Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
   font-stretch:condensed;
   font-weight:900;
-  letter-spacing:-.055em;
-  line-height:.78;
+  letter-spacing:-.015em; 
+  line-height:0.9; 
 }
 .mono{
   font-family:"Courier New",Courier,monospace;
@@ -66,7 +66,6 @@ img{display:block;max-width:100%}
 .red{color:var(--red)}
 .acid{color:var(--acid);background:var(--ink);padding:0 .12em}
 
-/* noise made with CSS, not an overlay gradient */
 body:before{
   content:"";position:fixed;z-index:99;inset:0;pointer-events:none;opacity:.035;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -83,7 +82,7 @@ header{
 .brand span{display:flex;flex-direction:column;align-items:flex-start}
 .brand-name{
   font-family:Impact,"Arial Narrow",sans-serif;font-size:1.35rem;
-  letter-spacing:-.02em;line-height:.8;
+  letter-spacing:-.01em;line-height:.9;
 }
 .brand-place{margin-top:4px;font:700 .52rem "Courier New",monospace;text-transform:uppercase;letter-spacing:.06em}
 .nav-links{display:flex;align-items:center;gap:25px}
@@ -119,11 +118,15 @@ header{
   display:inline-block;background:var(--red);color:#fff;padding:7px 10px;
   font:700 .63rem "Courier New",monospace;transform:rotate(-1deg);
 }
+
+/* CORREÇÃO 2: H1 do Hero (FEITO NA PELE) */
 .hero h1{
   margin:27px 0 0;
   font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(6rem,17vw,14.8rem);
-  font-weight:900;letter-spacing:-.075em;line-height:.69;
+  font-size:clamp(5rem, 10.5vw, 11.5rem); 
+  font-weight:900;
+  letter-spacing:-.015em; 
+  line-height:0.9; 
   text-transform:uppercase;
 }
 .hero h1 .outline{
@@ -151,7 +154,8 @@ header{
   display:flex;flex-direction:column;justify-content:space-between;
 }
 .hero-photo{margin:18px 0 22px;border-left:2px solid var(--ink);padding-left:10px;height:360px}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}.hero-photo figcaption{margin-top:7px;color:var(--gray)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-photo figcaption{margin-top:7px;color:var(--gray)}
 .hero-side .stamp{
   width:108px;height:108px;border:3px solid var(--ink);border-radius:50%;
   display:grid;place-items:center;text-align:center;
@@ -160,8 +164,8 @@ header{
 .hero-side .stamp i{font-size:1.5rem}
 .hero-side-bottom{border-top:2px solid var(--ink);padding-top:17px}
 .hero-side-bottom strong{
-  display:block;font:900 4.7rem/.72 Impact,"Arial Narrow",sans-serif;
-  letter-spacing:-.06em;
+  display:block;font:900 4.7rem/0.9 Impact,"Arial Narrow",sans-serif;
+  letter-spacing:-.015em;
 }
 .hero-side-bottom span{display:block;margin-top:12px}
 .hero-tape{
@@ -179,15 +183,19 @@ header{
 
 /* ---------------- SERVICES / WALL OF FLYERS ---------------- */
 .services-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
+
+/* CORREÇÃO 3: Título de Serviços (NA BANCADA) */
 .services-head h2{
   margin:0;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(4.5rem,10vw,9rem);letter-spacing:-.07em;line-height:.7;
+  font-size:clamp(4.5rem,10vw,9rem);
+  letter-spacing:-.015em; 
+  line-height:0.9;
 }
 .services-head p{width:300px;font-size:.78rem;font-weight:700;line-height:1.4}
 .service-wall{border-top:3px solid var(--ink)}
 .service{
   min-height:205px;display:grid;
-  grid-template-columns:60px minmax(180px,230px) minmax(150px,.75fr) minmax(220px,1.2fr) minmax(125px,.65fr);
+  grid-template-columns: 50px 220px minmax(150px, 1fr) minmax(200px, 1.3fr) auto;
   align-items:center;gap:20px;border-bottom:1px solid var(--line);
 }
 .service>*{min-width:0}
@@ -197,7 +205,9 @@ header{
 .service-photo img{width:100%;height:100%;object-fit:cover;object-position:center;background:var(--paper-dark)}
 .service h3{
   margin:0;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(3rem,5vw,5rem);letter-spacing:-.055em;line-height:.75;
+  font-size:clamp(3rem,5vw,5rem);
+  letter-spacing:-.015em;
+  line-height:0.9;
 }
 .service-desc{font-size:.77rem;line-height:1.5;font-weight:600}
 .service-desc,.service h3,.service-action{min-width:0;overflow-wrap:anywhere}
@@ -214,24 +224,29 @@ header{
   display:grid;grid-template-columns:1fr 1fr;align-items:end;
   border-bottom:2px solid var(--white);padding-bottom:20px;margin-bottom:18px;
 }
+
+/* CORREÇÃO 4: Título Portfólio (TRABALHOS) */
 .portfolio-header h2{
   margin:0;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(5rem,12vw,12rem);letter-spacing:-.08em;line-height:.68;
+  font-size:clamp(5rem,12vw,12rem);
+  letter-spacing:-.015em;
+  line-height:0.9;
 }
 .portfolio-meta{text-align:right}
 .portfolio-meta strong{font:700 .75rem "Courier New"}
 .portfolio-meta span{display:block;color:var(--gray);margin-top:7px;font-size:.68rem}
+
 .portfolio-grid{
   display:grid;grid-template-columns:repeat(12,1fr);
   grid-auto-rows:95px;gap:12px;
 }
 .portfolio-item{position:relative;overflow:hidden;border:0;padding:0;background:var(--ink-2);cursor:pointer}
-.portfolio-item:nth-child(1){grid-column:1 / 7;grid-row:span 7}
-.portfolio-item:nth-child(2){grid-column:7 / 9;grid-row:span 4}
-.portfolio-item:nth-child(3){grid-column:9 / 13;grid-row:span 5}
-.portfolio-item:nth-child(4){grid-column:7 / 10;grid-row:span 5}
-.portfolio-item:nth-child(5){grid-column:10 / 13;grid-row:span 4}
-.portfolio-item:nth-child(6){grid-column:1 / 6;grid-row:span 3}
+.portfolio-item:nth-child(1){grid-area: 1 / 1 / 8 / 7;}
+.portfolio-item:nth-child(2){grid-area: 1 / 7 / 5 / 10;}
+.portfolio-item:nth-child(3){grid-area: 1 / 10 / 6 / 13;}
+.portfolio-item:nth-child(4){grid-area: 5 / 7 / 11 / 10;}
+.portfolio-item:nth-child(5){grid-area: 6 / 10 / 11 / 13;}
+.portfolio-item:nth-child(6){grid-area: 8 / 1 / 11 / 7;}
 .portfolio-item img{width:100%;height:100%;object-fit:cover;background:var(--ink-2);transition:transform .35s}
 .portfolio-item:hover img,.portfolio-item:focus-visible img{transform:scale(1.035)}
 .portfolio-item:after{
@@ -247,9 +262,13 @@ header{
 /* ---------------- PROCESS / TECHNICAL SHEET ---------------- */
 .process{background:var(--blue);color:#fff;border-color:#fff}
 .process-grid{display:grid;grid-template-columns:.75fr 1.8fr;gap:75px}
+
+/* CORREÇÃO 5: Título Processo (COMO COMEÇA) */
 .process-title h2{
   margin:14px 0;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(4rem,8vw,8rem);line-height:.7;letter-spacing:-.07em;
+  font-size:clamp(4rem,8vw,8rem);
+  line-height:0.9;
+  letter-spacing:-.015em;
 }
 .process-title p{max-width:300px;font-size:.8rem;font-weight:700}
 .steps{border-top:2px solid #fff}
@@ -258,15 +277,24 @@ header{
   padding:28px 0;border-bottom:1px solid rgba(255,255,255,.4)
 }
 .step-no{font:700 .65rem "Courier New";color:var(--acid)}
-.step h3{margin:0;font-family:Impact,"Arial Narrow",sans-serif;font-size:2.7rem;letter-spacing:-.04em;line-height:.8}
+.step h3{
+  margin:0;font-family:Impact,"Arial Narrow",sans-serif;
+  font-size:2.7rem;
+  letter-spacing:-.015em;
+  line-height:0.9;
+}
 .step p{font-size:.76rem;font-weight:600;margin:0}
 
 /* ---------------- FAQ / PAPER FORM ---------------- */
 .faq{background:var(--paper-dark)}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:75px}
+
+/* CORREÇÃO 6: Título Dúvidas (ANTES DA AGULHA) */
 .faq-title h2{
   margin:12px 0;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(4rem,8vw,8rem);line-height:.68;letter-spacing:-.07em;
+  font-size:clamp(4rem,8vw,8rem);
+  line-height:0.9;
+  letter-spacing:-.015em;
 }
 .faq-title p{font-size:.75rem;font-weight:700;max-width:280px}
 .faq-list{border-top:3px solid var(--ink)}
@@ -290,9 +318,13 @@ header{
   border:3px solid var(--ink);padding:27px;background:var(--paper);
   box-shadow:10px 10px 0 var(--ink);min-width:0;
 }
+
+/* CORREÇÃO 7: Título Localização (PASSA NO AZ) */
 .contact-card h2{
   margin:14px 0 38px;font-family:Impact,"Arial Narrow",sans-serif;
-  font-size:clamp(4rem,8vw,8rem);line-height:.68;letter-spacing:-.07em;
+  font-size:clamp(4rem,8vw,8rem);
+  line-height:0.9;
+  letter-spacing:-.015em;
 }
 .detail{display:grid;grid-template-columns:25px 1fr;gap:12px;margin:20px 0;font-size:.75rem;font-weight:700}
 .detail i{color:var(--red);margin-top:3px}
@@ -305,7 +337,7 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
 .footer-links{display:flex;gap:20px;flex-wrap:wrap;font:700 .6rem "Courier New";text-transform:uppercase}
 .footer-links a:hover{color:var(--acid)}
 .footer-copy{color:#777;font-size:.67rem}
-.footer-logo{font:900 3rem/.7 Impact,"Arial Narrow",sans-serif;letter-spacing:-.07em}
+.footer-logo{font:900 3rem/.7 Impact,"Arial Narrow",sans-serif;letter-spacing:-.015em}
 .floating{
   position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;
   display:grid;place-items:center;background:var(--red);color:#fff;
@@ -360,7 +392,8 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
   .service-action{grid-area:action;justify-self:start;text-align:left}
   .process-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
   .portfolio-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
-  .portfolio-item:nth-child(n){grid-column:auto;grid-row:auto}
+  
+  .portfolio-item:nth-child(n){grid-area: auto;} 
   .portfolio-item:nth-child(1){grid-column:span 2;grid-row:span 3}
   .portfolio-item:nth-child(4){grid-column:span 2}
 }
@@ -368,11 +401,14 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
   .container{width:calc(100% - 24px)}
   .hero{min-height:760px}
   .hero-inner{min-height:693px}
-  .hero h1{font-size:clamp(4.35rem,21vw,6.8rem);letter-spacing:-.08em}
+  
+  /* Mantendo o Mobile Seguro e com respiro */
+  .hero h1{font-size:clamp(4.35rem,21vw,6.8rem); letter-spacing:-.015em;}
   .services-head h2{font-size:clamp(3.8rem,18vw,6.2rem)}
   .portfolio-header h2{font-size:clamp(4rem,19vw,7rem)}
   .process-title h2{font-size:clamp(3.6rem,18vw,6.2rem)}
   .faq-title h2,.contact-card h2{font-size:clamp(3.6rem,18vw,6.2rem)}
+  
   .hero-note,.hero-actions{margin-left:0}
   .hero-tape{top:auto;bottom:90px}
   .services-head{display:block}
@@ -389,7 +425,9 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
   .portfolio-header{grid-template-columns:1fr}
   .portfolio-meta{text-align:left;margin-top:22px}
   .portfolio-grid{grid-template-columns:1fr;grid-auto-rows:260px}
-  .portfolio-item:nth-child(n){grid-column:auto!important;grid-row:auto!important}
+  
+  .portfolio-item:nth-child(n){grid-area: auto !important; grid-column:auto!important;grid-row:auto!important}
+  
   .step{grid-template-columns:45px 1fr}
   .step p{grid-column:2}
   .footer-content{display:block}
