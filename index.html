@@ -9,11 +9,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 <style>
-/* =========================================================
-   STUDIO AZ — ART DIRECTION
-   "TATTOO FLASH SHEET / STREET POSTER / WORKSHOP WALL"
-   No gradients. No glass. No rounded cards. No SaaS UI.
-   ========================================================= */
+
 :root{
   --paper:#F5F5F5;
   --paper-dark:#D9D9DC;
@@ -43,7 +39,6 @@ img{display:block;max-width:100%}
 ::selection{background:var(--acid);color:#000}
 .container{width:min(var(--max),calc(100% - 34px));margin:auto}
 
-/* CORREÇÃO 1: Espaçamento de letras (letter-spacing) e altura de linha (line-height) ajustados */
 .display{
   font-family:"Arial Narrow","Helvetica Neue Condensed",Impact,sans-serif;
   font-stretch:condensed;
@@ -71,7 +66,6 @@ body:before{
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* ---------------- HEADER ---------------- */
 header{
   position:fixed;z-index:60;left:0;right:0;top:0;
   height:67px;background:var(--paper);
@@ -98,7 +92,7 @@ header{
 .nav-cta:hover{background:var(--red)}
 .menu-button{display:none;border:0;background:none;font-size:1.15rem}
 
-/* ---------------- HERO / POSTER ---------------- */
+
 .hero{
   min-height:930px;padding-top:67px;position:relative;overflow:hidden;
   background:var(--paper);
@@ -119,7 +113,6 @@ header{
   font:700 .63rem "Courier New",monospace;transform:rotate(-1deg);
 }
 
-/* CORREÇÃO 2: H1 do Hero (FEITO NA PELE) */
 .hero h1{
   margin:27px 0 0;
   font-family:Impact,"Arial Narrow",sans-serif;
@@ -181,10 +174,10 @@ header{
 }
 .hero-bottom span:first-child{flex-shrink:0}
 
-/* ---------------- SERVICES / WALL OF FLYERS ---------------- */
+
 .services-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
 
-/* CORREÇÃO 3: Título de Serviços (NA BANCADA) */
+
 .services-head h2{
   margin:0;font-family:Impact,"Arial Narrow",sans-serif;
   font-size:clamp(4.5rem,10vw,9rem);
@@ -217,7 +210,6 @@ header{
 .service-action a{font:700 .63rem "Courier New";text-transform:uppercase}
 .service-action i{color:var(--red);margin-left:7px}
 
-/* ---------------- PORTFOLIO / CONTACT SHEET ---------------- */
 .portfolio{background:var(--ink);color:var(--white);border-color:var(--paper)}
 .portfolio .eyebrow{color:var(--text-secondary)}
 .portfolio-header{
@@ -225,7 +217,6 @@ header{
   border-bottom:2px solid var(--white);padding-bottom:20px;margin-bottom:18px;
 }
 
-/* CORREÇÃO 4: Título Portfólio (TRABALHOS) */
 .portfolio-header h2{
   margin:0;font-family:Impact,"Arial Narrow",sans-serif;
   font-size:clamp(5rem,12vw,12rem);
@@ -259,11 +250,11 @@ header{
   background:var(--acid);color:#000;font:900 .58rem "Courier New";
 }
 
-/* ---------------- PROCESS / TECHNICAL SHEET ---------------- */
+
 .process{background:var(--blue);color:#fff;border-color:#fff}
 .process-grid{display:grid;grid-template-columns:.75fr 1.8fr;gap:75px}
 
-/* CORREÇÃO 5: Título Processo (COMO COMEÇA) */
+
 .process-title h2{
   margin:14px 0;font-family:Impact,"Arial Narrow",sans-serif;
   font-size:clamp(4rem,8vw,8rem);
@@ -285,11 +276,11 @@ header{
 }
 .step p{font-size:.76rem;font-weight:600;margin:0}
 
-/* ---------------- FAQ / PAPER FORM ---------------- */
+
 .faq{background:var(--paper-dark)}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:75px}
 
-/* CORREÇÃO 6: Título Dúvidas (ANTES DA AGULHA) */
+
 .faq-title h2{
   margin:12px 0;font-family:Impact,"Arial Narrow",sans-serif;
   font-size:clamp(4rem,8vw,8rem);
@@ -311,7 +302,7 @@ header{
 .faq-item.open .faq-answer{grid-template-rows:1fr}
 .faq-item.open .faq-answer p{padding-bottom:19px}
 
-/* ---------------- LOCATION / RECEIPT ---------------- */
+
 .contact{background:var(--paper);border-top:3px solid var(--ink)}
 .contact-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:42px;align-items:stretch}
 .contact-card{
@@ -319,7 +310,6 @@ header{
   box-shadow:10px 10px 0 var(--ink);min-width:0;
 }
 
-/* CORREÇÃO 7: Título Localização (PASSA NO AZ) */
 .contact-card h2{
   margin:14px 0 38px;font-family:Impact,"Arial Narrow",sans-serif;
   font-size:clamp(4rem,8vw,8rem);
@@ -331,7 +321,7 @@ header{
 .detail strong{display:block;font:700 .61rem "Courier New";margin-bottom:4px}
 .map{display:block;width:100%;height:100%;min-height:450px;min-width:0;border:3px solid var(--ink);border-radius:2px;filter:grayscale(1) contrast(1.2)}
 
-/* ---------------- FOOTER ---------------- */
+
 footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3px solid var(--ink)}
 .footer-content{display:flex;justify-content:space-between;gap:30px}
 .footer-links{display:flex;gap:20px;flex-wrap:wrap;font:700 .6rem "Courier New";text-transform:uppercase}
@@ -349,7 +339,7 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
 }
 .floating:hover .tooltip{opacity:1}
 
-/* ---------------- MOTION / LIGHTBOX ---------------- */
+
 .reveal{opacity:0;transform:translateY(14px);transition:.5s ease}
 .reveal.visible{opacity:1;transform:none}
 .lightbox{
@@ -366,7 +356,7 @@ footer{background:var(--ink);color:var(--paper);padding:55px 0 90px;border-top:3
 :focus-visible{outline:3px solid var(--acid);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}.reveal{opacity:1;transform:none}}
 
-/* ---------------- RESPONSIVE ---------------- */
+
 @media(max-width:900px){
   .nav-links,.nav-cta{display:none}
   .menu-button{display:block}
